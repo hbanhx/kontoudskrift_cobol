@@ -80,8 +80,8 @@ pause
 
 - kør filen: 
 ```
-.\kontoudskrift.exe
-.\statistik.exe
+./kontoudskrift.exe
+./statistik.exe
 ```
 
 ## Output 
