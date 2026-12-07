@@ -1,0 +1,100 @@
+0001Sydbank                       Søndergade 215B, 3000 Aarhus                      +45 57135655   kontakt@sydbank.dk            
+0002Spar Nord Bank                Strandvejen 611, 9000 Aalborg                     +45 29494718   kontakt@sparnordbank.dk       
+0003Jyske Bank                    Frederiks Allé 370C, 5000 Esbjerg                 +45 55830763   kontakt@jyskebank.dk          
+0004Jyske Bank                    Østerbrogade 665C, 8900 Esbjerg                   +45 23133281   kontakt@jyskebank.dk          
+0005Sydbank                       Vesterbrogade 174B, 2100 Aalborg                  +45 93199475   kontakt@sydbank.dk            
+0006Danske Bank                   Nørreport 882, 6700 Aalborg                       +45 39897903   kontakt@danskebank.dk         
+0007Nykredit Bank                 Hovedgaden 543B, 6700 Esbjerg                     +45 65594726   kontakt@nykreditbank.dk       
+0008Spar Nord Bank                Nørreport 762A, 3000 Odense                       +45 25469183   kontakt@sparnordbank.dk       
+0009Arbejdernes Landsbank         Frederiks Allé 699B, 6700 Aalborg                 +45 19831441   kontakt@arbejderneslandsbank.dk
+0010Jyske Bank                    Vesterbrogade 904A, 7100 Aalborg                  +45 11752540   kontakt@jyskebank.dk          
+0011Arbejdernes Landsbank         Nørreport 154B, 8000 Odense                       +45 66074974   kontakt@arbejderneslandsbank.dk
+0012Sydbank                       Strandvejen 375C, 7100 Odense                     +45 92615181   kontakt@sydbank.dk            
+0013Sydbank                       Frederiks Allé 78, 4700 Aalborg                   +45 47167721   kontakt@sydbank.dk            
+0014Spar Nord Bank                Amagerbrogade 98A, 4000 Randers                   +45 30416243   kontakt@sparnordbank.dk       
+0015Jyske Bank                    Østerbrogade 197A, 5000 Næstved                   +45 52782831   kontakt@jyskebank.dk          
+0016Handelsbanken                 Nørreport 848, 6700 Randers                       +45 49810153   kontakt@handelsbanken.dk      
+0017Spar Nord Bank                Hovedgaden 692A, 4700 København                   +45 40772449   kontakt@sparnordbank.dk       
+0018Sydbank                       Søndergade 714, 4000 Roskilde                     +45 56770887   kontakt@sydbank.dk            
+0019Handelsbanken                 Søndergade 941B, 7100 Helsingør                   +45 46522905   kontakt@handelsbanken.dk      
+0020Jyske Bank                    Frederiks Allé 967C, 8000 Vejle                   +45 97177196   kontakt@jyskebank.dk          
+0021Nykredit Bank                 Amagerbrogade 163C, 3000 Roskilde                 +45 46147849   kontakt@nykreditbank.dk       
+0022Nykredit Bank                 Frederiks Allé 858, 7100 Aalborg                  +45 37146397   kontakt@nykreditbank.dk       
+0023Danske Bank                   Søndergade 646, 8000 Vejle                        +45 85612288   kontakt@danskebank.dk         
+0024Nykredit Bank                 Søndergade 346C, 2100 Næstved                     +45 97000123   kontakt@nykreditbank.dk       
+0025Danske Bank                   Frederiks Allé 626C, 3000 København               +45 61475242   kontakt@danskebank.dk         
+0026Arbejdernes Landsbank         Frederiks Allé 356C, 9000 København               +45 27444103   kontakt@arbejderneslandsbank.dk
+0027Jyske Bank                    Amagerbrogade 734B, 2100 Odense                   +45 64572672   kontakt@jyskebank.dk          
+0028Spar Nord Bank                Vesterbrogade 521C, 9000 Næstved                  +45 24848927   kontakt@sparnordbank.dk       
+0029Jyske Bank                    Amagerbrogade 332A, 2100 Næstved                  +45 27587644   kontakt@jyskebank.dk          
+0030Sydbank                       Vesterbrogade 751C, 6700 Næstved                  +45 36557766   kontakt@sydbank.dk            
+0031Spar Nord Bank                Vesterbrogade 138A, 4000 Esbjerg                  +45 48429264   kontakt@sparnordbank.dk       
+0032Arbejdernes Landsbank         Søndergade 282B, 5000 Aalborg                     +45 10778676   kontakt@arbejderneslandsbank.dk
+0033Spar Nord Bank                Hovedgaden 3, 4700 Randers                        +45 71102272   kontakt@sparnordbank.dk       
+0034Sydbank                       Søndergade 176C, 5000 Vejle                       +45 46675245   kontakt@sydbank.dk            
+0035Jyske Bank                    Søndergade 35C, 5000 Næstved                      +45 98007610   kontakt@jyskebank.dk          
+0036Handelsbanken                 Amagerbrogade 517, 7100 København                 +45 30008529   kontakt@handelsbanken.dk      
+0037Arbejdernes Landsbank         Strandvejen 561, 3000 Næstved                     +45 63999884   kontakt@arbejderneslandsbank.dk
+0038Nordea                        Amagerbrogade 794B, 2100 København                +45 44887415   kontakt@nordea.dk             
+0039Handelsbanken                 Vesterbrogade 989C, 9000 København                +45 11376802   kontakt@handelsbanken.dk      
+0040Spar Nord Bank                Strandvejen 103A, 5000 Esbjerg                    +45 75389659   kontakt@sparnordbank.dk       
+0041Sydbank                       Nørreport 378, 4700 Esbjerg                       +45 86508930   kontakt@sydbank.dk            
+0042Arbejdernes Landsbank         Hovedgaden 19A, 8000 Esbjerg                      +45 48878212   kontakt@arbejderneslandsbank.dk
+0043Nykredit Bank                 Hovedgaden 428A, 9000 København                   +45 40165913   kontakt@nykreditbank.dk       
+0044Danske Bank                   Strandvejen 873, 2100 Helsingør                   +45 66923654   kontakt@danskebank.dk         
+0045Danske Bank                   Østerbrogade 919A, 6700 Randers                   +45 30639482   kontakt@danskebank.dk         
+0046Spar Nord Bank                Amagerbrogade 559B, 2100 Roskilde                 +45 55822114   kontakt@sparnordbank.dk       
+0047Nykredit Bank                 Hovedgaden 923C, 9000 Aalborg                     +45 48614456   kontakt@nykreditbank.dk       
+0048Danske Bank                   Vesterbrogade 554B, 3000 Roskilde                 +45 79531751   kontakt@danskebank.dk         
+0049Arbejdernes Landsbank         Vesterbrogade 610A, 4000 Esbjerg                  +45 72031297   kontakt@arbejderneslandsbank.dk
+0050Nykredit Bank                 Strandvejen 596C, 7100 Roskilde                   +45 10851093   kontakt@nykreditbank.dk       
+0051Spar Nord Bank                Amagerbrogade 443B, 9000 Randers                  +45 73964652   kontakt@sparnordbank.dk       
+0052Spar Nord Bank                Vesterbrogade 257, 8000 Helsingør                 +45 80113729   kontakt@sparnordbank.dk       
+0053Jyske Bank                    Nørreport 582C, 4700 Aalborg                      +45 31612464   kontakt@jyskebank.dk          
+0054Jyske Bank                    Nørreport 84C, 8900 København                     +45 86465649   kontakt@jyskebank.dk          
+0055Handelsbanken                 Frederiks Allé 640C, 9000 Aarhus                  +45 44517813   kontakt@handelsbanken.dk      
+0056Jyske Bank                    Vesterbrogade 177C, 6700 København                +45 99286524   kontakt@jyskebank.dk          
+0057Arbejdernes Landsbank         Østerbrogade 155, 7100 Helsingør                  +45 56009257   kontakt@arbejderneslandsbank.dk
+0058Nykredit Bank                 Amagerbrogade 88, 8000 Randers                    +45 37489610   kontakt@nykreditbank.dk       
+0059Sydbank                       Frederiks Allé 70, 8000 Helsingør                 +45 32331086   kontakt@sydbank.dk            
+0060Nykredit Bank                 Strandvejen 21A, 7100 København                   +45 17288429   kontakt@nykreditbank.dk       
+0061Danske Bank                   Søndergade 725A, 4000 Helsingør                   +45 81760493   kontakt@danskebank.dk         
+0062Jyske Bank                    Nørreport 370A, 4700 Helsingør                    +45 77549281   kontakt@jyskebank.dk          
+0063Arbejdernes Landsbank         Vesterbrogade 922B, 2100 Aarhus                   +45 72026677   kontakt@arbejderneslandsbank.dk
+0064Nordea                        Vesterbrogade 242B, 2100 Esbjerg                  +45 23697513   kontakt@nordea.dk             
+0065Sydbank                       Nørreport 569B, 2100 Roskilde                     +45 53326659   kontakt@sydbank.dk            
+0066Sydbank                       Vesterbrogade 552, 6700 København                 +45 41198057   kontakt@sydbank.dk            
+0067Handelsbanken                 Hovedgaden 338A, 6700 Aarhus                      +45 82822259   kontakt@handelsbanken.dk      
+0068Jyske Bank                    Amagerbrogade 864B, 2100 Esbjerg                  +45 50393729   kontakt@jyskebank.dk          
+0069Sydbank                       Nørreport 750B, 8900 Roskilde                     +45 93309227   kontakt@sydbank.dk            
+0070Danske Bank                   Søndergade 773B, 8000 Næstved                     +45 16417007   kontakt@danskebank.dk         
+0071Handelsbanken                 Nørreport 626C, 7100 Esbjerg                      +45 50195420   kontakt@handelsbanken.dk      
+0072Jyske Bank                    Strandvejen 847, 6700 Helsingør                   +45 19613572   kontakt@jyskebank.dk          
+0073Jyske Bank                    Strandvejen 191, 5000 Næstved                     +45 67672326   kontakt@jyskebank.dk          
+0074Sydbank                       Amagerbrogade 506, 2100 Aalborg                   +45 79865297   kontakt@sydbank.dk            
+0075Nordea                        Østerbrogade 941, 8900 Esbjerg                    +45 52281497   kontakt@nordea.dk             
+0076Sydbank                       Strandvejen 699C, 6700 Odense                     +45 15967734   kontakt@sydbank.dk            
+0077Sydbank                       Frederiks Allé 782C, 9000 Odense                  +45 51235784   kontakt@sydbank.dk            
+0078Jyske Bank                    Østerbrogade 972C, 9000 Vejle                     +45 87345479   kontakt@jyskebank.dk          
+0079Jyske Bank                    Østerbrogade 928B, 2100 Aarhus                    +45 41020631   kontakt@jyskebank.dk          
+0080Danske Bank                   Strandvejen 343A, 2100 Roskilde                   +45 14389380   kontakt@danskebank.dk         
+0081Nykredit Bank                 Hovedgaden 853A, 9000 Aalborg                     +45 40958033   kontakt@nykreditbank.dk       
+0082Spar Nord Bank                Vesterbrogade 428A, 4700 Randers                  +45 80359918   kontakt@sparnordbank.dk       
+0083Nordea                        Søndergade 890A, 8000 Aarhus                      +45 91742073   kontakt@nordea.dk             
+0084Arbejdernes Landsbank         Vesterbrogade 914, 4700 Roskilde                  +45 72556860   kontakt@arbejderneslandsbank.dk
+0085Jyske Bank                    Østerbrogade 666B, 2100 Næstved                   +45 34434953   kontakt@jyskebank.dk          
+0086Spar Nord Bank                Hovedgaden 47C, 7100 Helsingør                    +45 94152596   kontakt@sparnordbank.dk       
+0087Nykredit Bank                 Frederiks Allé 413A, 7100 Aalborg                 +45 81476054   kontakt@nykreditbank.dk       
+0088Danske Bank                   Strandvejen 404B, 5000 Odense                     +45 44867912   kontakt@danskebank.dk         
+0089Jyske Bank                    Amagerbrogade 702C, 4000 Esbjerg                  +45 37022810   kontakt@jyskebank.dk          
+0090Handelsbanken                 Vesterbrogade 892, 8900 Odense                    +45 66349017   kontakt@handelsbanken.dk      
+0091Spar Nord Bank                Frederiks Allé 357A, 9000 Randers                 +45 99438745   kontakt@sparnordbank.dk       
+0092Handelsbanken                 Vesterbrogade 550C, 6700 Esbjerg                  +45 92546184   kontakt@handelsbanken.dk      
+0093Jyske Bank                    Vesterbrogade 556A, 3000 København                +45 34304751   kontakt@jyskebank.dk          
+0094Sydbank                       Østerbrogade 527B, 8000 Helsingør                 +45 32187583   kontakt@sydbank.dk            
+0095Arbejdernes Landsbank         Amagerbrogade 289C, 3000 Roskilde                 +45 47856637   kontakt@arbejderneslandsbank.dk
+0096Spar Nord Bank                Strandvejen 633C, 9000 Aalborg                    +45 25170843   kontakt@sparnordbank.dk       
+0097Nordea                        Vesterbrogade 803, 3000 Randers                   +45 25139440   kontakt@nordea.dk             
+0098Spar Nord Bank                Østerbrogade 110B, 8900 Odense                    +45 23853864   kontakt@sparnordbank.dk       
+0099Nykredit Bank                 Hovedgaden 629B, 9000 Esbjerg                     +45 30347942   kontakt@nykreditbank.dk       
+0100Spar Nord Bank                Strandvejen 962A, 4700 Vejle                      +45 38240580   kontakt@sparnordbank.dk       
