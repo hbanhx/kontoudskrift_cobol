@@ -50,19 +50,19 @@
        01 WS-EOF-TRANSACTIONS PIC X VALUE "N".
 
        01 WS-AMOUNT PIC S9(13)V99 VALUE ZEROS.
-       01 WS-AMOUNT-DISPLAY PIC -(11)9.99.
+       01 WS-AMOUNT-DP PIC -(11)9.99.
 
        01 WS-AMOUNT-LCY PIC S9(13)V99 VALUE ZEROS.
-       01 WS-AMOUNT-LCY-DISPLAY PIC -(11)9.99.
+       01 WS-AMOUNT-LCY-DP PIC -(11)9.99.
 
        01 WS-TOTAL-PMT-LCY-IN PIC S9(13)V99 VALUE ZEROS.
-       01 WS-TOTAL-PMT-LCY-IN-DISPLAY PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
+       01 WS-TOTAL-PMT-LCY-IN-DP PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
 
        01 WS-TOTAL-PMT-LCY-OUT PIC S9(13)V99 VALUE ZEROS.
-       01 WS-TOTAL-PMT-LCY-OUT-DISPLAY PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
+       01 WS-TOTAL-PMT-LCY-OUT-DP PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
 
        01 WS-BALANCE-LCY PIC S9(13)V99 VALUE 50000.00.
-       01 WS-BALANCE-LCY-DISPLAY PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
+       01 WS-BALANCE-LCY-DP PIC -ZZZ,ZZZ,ZZZ,ZZ9.99.
 
        01 WS-PREV-ACCOUNT PIC X(12) VALUE SPACES.
        01 WS-FIRST PIC X VALUE "Y".
@@ -249,19 +249,19 @@
        WRITE-FOOTER.
        
            MOVE WS-TOTAL-PMT-LCY-IN
-              TO WS-TOTAL-PMT-LCY-IN-DISPLAY
+              TO WS-TOTAL-PMT-LCY-IN-DP
        
            MOVE WS-TOTAL-PMT-LCY-OUT
-              TO WS-TOTAL-PMT-LCY-OUT-DISPLAY
+              TO WS-TOTAL-PMT-LCY-OUT-DP
        
            MOVE WS-BALANCE-LCY
-              TO WS-BALANCE-LCY-DISPLAY
+              TO WS-BALANCE-LCY-DP
        
            MOVE SPACES TO OUTPUT-REC
            STRING
               "Totalt indbetalt (DKK): "
               DELIMITED BY SIZE
-              WS-TOTAL-PMT-LCY-IN-DISPLAY
+              WS-TOTAL-PMT-LCY-IN-DP
               DELIMITED BY SIZE
               INTO OUTPUT-REC
            END-STRING
@@ -271,7 +271,7 @@
            STRING
               "Totalt udbetalt (DKK): "
               DELIMITED BY SIZE
-              WS-TOTAL-PMT-LCY-OUT-DISPLAY
+              WS-TOTAL-PMT-LCY-OUT-DP
               DELIMITED BY SIZE
               INTO OUTPUT-REC
            END-STRING
@@ -281,7 +281,7 @@
            STRING
               "Saldo (DKK): "
               DELIMITED BY SIZE
-              WS-BALANCE-LCY-DISPLAY
+              WS-BALANCE-LCY-DP
               DELIMITED BY SIZE
               INTO OUTPUT-REC
            END-STRING
@@ -312,8 +312,8 @@
       * TRANSACTIONS SECTION
        WRITE-TRANSACTION.
 
-           MOVE WS-AMOUNT TO WS-AMOUNT-DISPLAY
-           MOVE WS-AMOUNT-LCY TO WS-AMOUNT-LCY-DISPLAY
+           MOVE WS-AMOUNT TO WS-AMOUNT-DP
+           MOVE WS-AMOUNT-LCY TO WS-AMOUNT-LCY-DP
        
            MOVE SPACES TO OUTPUT-REC
        
@@ -330,12 +330,12 @@
        
               " " DELIMITED BY SIZE
        
-              FUNCTION TRIM(WS-AMOUNT-LCY-DISPLAY)
+              FUNCTION TRIM(WS-AMOUNT-LCY-DP)
               DELIMITED BY SIZE
        
               " " DELIMITED BY SIZE
        
-              FUNCTION TRIM(WS-AMOUNT-DISPLAY)
+              FUNCTION TRIM(WS-AMOUNT-DP)
               DELIMITED BY SIZE
        
               " " DELIMITED BY SIZE

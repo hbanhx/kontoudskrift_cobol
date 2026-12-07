@@ -73,8 +73,8 @@
        01 WS-MAX-TYPE-NAME            PIC X(15) VALUE SPACES.
        01 WS-MAX-TYPE-COUNT           PIC 9(9) VALUE ZEROS.
        
-       01 WS-MONTH-PMT-LCY-IN-DP  PIC ZZZ,ZZZ,ZZZ,ZZ9.99-.
-       01 WS-MONTH-PMT-LCY-OUT-DP  PIC ZZZ,ZZZ,ZZZ,ZZ9.99-.
+       01 WS-MONTH-PMT-LCY-IN-DP      PIC ZZZ,ZZZ,ZZZ,ZZ9.99-.
+       01 WS-MONTH-PMT-LCY-OUT-DP     PIC ZZZ,ZZZ,ZZZ,ZZ9.99-.
        01 WS-MONTH-PMT-LCY-TRF-DP     PIC ZZZ,ZZZ,ZZZ,ZZ9.99-.
        01 WS-MONTH-TYPE-IN-COUNT-DP   PIC Z(8)9.
        01 WS-MONTH-TYPE-OUT-COUNT-DP  PIC Z(8)9.
@@ -119,21 +119,21 @@
            PERFORM UNTIL WS-EOF-TRANSACTIONS = "Y"
       
       *    Read each line from transaction file
-                   READ INPUT-FILE-TRANSACTIONS
-                   AT END
-                       MOVE "Y" TO WS-EOF-TRANSACTIONS
-                   NOT AT END
-                   PERFORM CONVERT-AMOUNT-TO-LCY
-                   PERFORM CONTROL-NEW-CPR-NO
-                   PERFORM TRANSACTION-TYPE-PER-MONTH
-                   PERFORM UPDATE-STORE
+              READ INPUT-FILE-TRANSACTIONS
+              AT END
+                  MOVE "Y" TO WS-EOF-TRANSACTIONS
+              NOT AT END
+              PERFORM CONVERT-AMOUNT-TO-LCY
+              PERFORM CONTROL-NEW-CPR-NO
+              PERFORM TRANSACTION-TYPE-PER-MONTH
+              PERFORM UPDATE-STORE
 
-               END-READ
+              END-READ
            END-PERFORM
        
       *    Handle last transaction
            IF WS-FIRST = "N"
-               PERFORM LAST-TRANSACTION
+              PERFORM LAST-TRANSACTION
            END-IF
            
            PERFORM DISPLAY-RANK
