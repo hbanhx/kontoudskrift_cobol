@@ -25,7 +25,6 @@
        01 WS-EOF-TRANSACTIONS         PIC X VALUE "N".
        01 WS-AMOUNT                   PIC S9(13)V99 VALUE ZEROS.
        01 WS-AMOUNT-LCY               PIC S9(13)V99 VALUE ZEROS.
-       01 WS-BALANCE-LCY              PIC S9(13)V99 VALUE 0.
        01 WS-PREV-CPR-NO              PIC X(12) VALUE SPACES.
        01 WS-PREV-CUSTOMER-NAME       PIC X(30) VALUE SPACES.
        01 WS-FIRST                    PIC X VALUE "Y".
@@ -93,13 +92,13 @@
       *::::: 11.1.3 STORES :::::::::::::::::::::::::::::::::::::::::  
 
        01 WS-STORE-TABLE.
-        05 WS-STORE                 OCCURS 50 TIMES.
-         10 WS-STORE-NAME        PIC X(20).
-         10 WS-STORE-COUNT       PIC 9(9).
-         10 WS-STORE-SUM-LCY     PIC S9(13)V99.
-       01 WS-STORE-USED                PIC 99 VALUE 0.
-       01 WS-STORE-IX                  PIC 99 VALUE 0.
-       01 WS-STORE-COUNT-DP       PIC Z(8)9.
+        05 WS-STORE                   OCCURS 50 TIMES.
+         10 WS-STORE-NAME             PIC X(20).
+         10 WS-STORE-COUNT            PIC 9(9).
+         10 WS-STORE-SUM-LCY          PIC S9(13)V99.
+       01 WS-STORE-USED               PIC 99 VALUE 0.
+       01 WS-STORE-IX                 PIC 99 VALUE 0.
+       01 WS-STORE-COUNT-DP           PIC Z(8)9.
          
 
       *::::: 11.1.4 TOP 5 STORES :::::::::::::::::::::::::::::::::::
@@ -187,9 +186,9 @@
            END-EVALUATE
            EXIT.
 
-       UPDATE-TOTALS.
-           ADD WS-AMOUNT-LCY TO WS-BALANCE-LCY
-           EXIT.
+      * UPDATE-TOTALS.
+      *     ADD WS-AMOUNT-LCY TO WS-BALANCE-LCY
+      *     EXIT.
 
 
       *    LAST-TRANSACTION FINISH TOTALS

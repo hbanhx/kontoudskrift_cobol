@@ -66,7 +66,7 @@ pause
 ```
 
 
-### Execute program
+## Execute program
 
 
 - Åben en terminal,fx i VS Code
@@ -84,7 +84,9 @@ pause
 .\statistik.exe
 ```
 
-### Output - et kontoudskrift fx: 
+## Output 
+
+### Eksempel kontoudskrift: 
 
 ```
 Kunde: Anne Thomsen
@@ -108,5 +110,30 @@ Saldo (DKK): -        328,723.69
 Med venlig hilsen
 Jyske Bank
 
-Note: encoding Windows-1252
+Encoding: Windows-1252
+```
+
+### Eksempel statistik:
+
+```
+Top 3 kunder med hÃ¸jeste saldo:
+CPR-NO: 270855-4729, Navn: Lars Larsen, Saldo: 4,041,586.53 DKK
+CPR-NO: 170780-2956, Navn: Mette Olsen, Saldo: 3,238,782.95 DKK
+CPR-NO: 050261-1362, Navn: Jens Andersen, Saldo: 3,124,558.71 DKK
+
+MÃ¥ned          Indbetalinger (DKK)        Udbetalinger (DKK)
+Januar               15,558,811.36              22,245,242.52-
+Februar              10,112,651.08-             18,570,157.45
+Marts                13,104,048.08-             10,320,435.07
+April                 3,052,860.40               4,158,822.20
+Maj                  33,036,600.05-              2,044,846.88
+Juni                 19,421,248.28-             18,046,976.99-
+Juli                 13,769,651.73               7,383,783.03-
+August               17,011,552.71-             15,887,339.92
+September            16,901,684.79               9,823,828.45
+Oktober              31,894,846.09              30,161,126.51-
+November             21,831,272.82               3,043,400.20
+December             12,117,387.65              12,321,285.80
+
+Encoding: Windows-1252
 ```
