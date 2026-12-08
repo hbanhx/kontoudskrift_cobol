@@ -197,7 +197,7 @@
            EXIT.
 
 
-      *    ::::: 11.1.1 RANK :::::::::::::::::::::::::::::::::::::::::::
+      *    ::::: TOP 3 RANK ::::::::::::::::::::::::::::::::::::::::::::
 
       *    If CPR-NO changes check if it is the first or last 
       *    CPR-NO line
@@ -283,7 +283,7 @@
            EXIT.
 
 
-      *::::: 11.1.2 MONTHS :::::::::::::::::::::::::::::::::::::::::::::
+      *::::: MONTHS STATS ::::::::::::::::::::::::::::::::::::::::::::::
            
        TRANSACTION-TYPE-PER-MONTH.
            MOVE DATETIME OF INPUT-REC-TRANSACTION(6:2)
@@ -361,7 +361,7 @@
            END-PERFORM
            EXIT.
 
-      *::::: 11.1.3 STORES NUMBER TRANSACTIONS :::::::::::::::::::::::::
+      *::::: STORES NUMBER TRANSACTIONS ::::::::::::::::::::::::::::::::
        
        UPDATE-STORE.
            PERFORM VARYING WS-STORE-IX FROM 1 BY 1
@@ -417,13 +417,13 @@
            EXIT.
 
 
-      *::::: 11.1.4 TOP 5 STORES TOTAL REVENUE :::::::::::::::::::::::::
+      *::::: STORES TOTAL REVENUE ::::::::::::::::::::::::::::::::::::::
 
       *Loop stores and insert into top 5
 
        CREATE-STORE-RANK.
            PERFORM VARYING WS-STORE-IX FROM 1 BY 1
-              UNTIL WS-STORE-IX > WS-STORE-USED
+              UNTIL WS-STORE-IX > WS-STORE-USED   
               PERFORM UPDATE-STORE-RANK
            END-PERFORM
            EXIT.

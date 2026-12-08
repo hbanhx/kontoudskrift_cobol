@@ -75,12 +75,13 @@ pause
 - Build .exe fil fx i PowerShell: 
 ```
 ./cobbuild.bat -x kontoudskrift.cob -o kontoudskrift.exe -lcob
-
+./cobbuild.bat -x statistik.cob -o statistik.exe -lcob
 ```
 
 - kør filen: 
 ```
 ./kontoudskrift.exe
+./statistik.exe
 
 ```
 
