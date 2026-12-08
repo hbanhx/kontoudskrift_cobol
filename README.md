@@ -4,7 +4,7 @@ Generér kontoudskrift for en kunde.
 
 ## Beskrivelse
 
-Dette COBOL projekt generér et kontoudskrift for en kunde.
+Dette COBOL projekt generér et kontoudskrift for en kunde fra .txt filer.
 
 ### Del 1: Læs data fra filer
 
@@ -26,6 +26,14 @@ Dette COBOL projekt generér et kontoudskrift for en kunde.
     - Beregn total indbetalt, udbetalt og samlet saldo i danske kroner
     - Kontoudskrifterne udskrives til en fil Kontoudskrifter.txt
     - Kontoudskrifterne adskilles blot med blanke linjer mellem kunder
+
+
+### Del 3: Statistik og analyser
+- Top 3 kunder med højeste saldo
+- Månedsvis statistik (uden år)
+- Statistik for butikker (antal transaktioner)
+- Top 5 butikker med højeste omsætning
+
 
 ## Getting Started
 
