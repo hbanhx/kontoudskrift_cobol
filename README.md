@@ -90,10 +90,12 @@ pause
 ```
 ./kontoudskrift.exe
 ./statistik.exe
-
 ```
 
 ## Output 
+
+- Fil: **Kontoudskrifter.txt**
+- Fil: **statistik.txt**
 
 ### Eksempel kontoudskrift: 
 
