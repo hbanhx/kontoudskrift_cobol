@@ -33,6 +33,7 @@ Dette COBOL projekt generér et kontoudskrift for en kunde fra .txt filer.
 - Månedsvis statistik (uden år)
 - Statistik for butikker (antal transaktioner)
 - Top 5 butikker med højeste omsætning
+- statistik udskrives til fil statistik.txt
 
 
 ## Getting Started
